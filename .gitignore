@@ -1,1 +1,28 @@
-﻿
+﻿# 忽略根目录下所有内容
+/*
+!.gitignore
+!.gitattributes
+!.idea/
+!.vsconfig
+!.vs
+!InventorySystems.sln
+!InventorySystems.uproject
+# 保留 Source 目录及所有内容
+!/Source/
+!/Source/**
+
+# 保留 Plugins 目录本身
+!/Plugins/
+
+# 忽略 Plugins 下的所有内容
+/Plugins/*
+
+# 保留每个插件的 Source 文件夹及内容
+!/Plugins/Inventory/
+/Plugins/Inventory/**
+!/Plugins/Inventory/Source/
+!/Plugins/Inventory/Source/**
+!/Plugins/Inventory/Resources/
+!/Plugins/Inventory/Resources/**
+!/Plugins/Inventory/Content/
+!/Plugins/Inventory/Content/**
