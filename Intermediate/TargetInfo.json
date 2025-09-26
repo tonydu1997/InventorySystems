@@ -1,0 +1,14 @@
+{
+	"Targets": [
+		{
+			"Name": "InventorySystems",
+			"Path": "..\\Source\\InventorySystems.Target.cs",
+			"Type": "Game"
+		},
+		{
+			"Name": "InventorySystemsEditor",
+			"Path": "..\\Source\\InventorySystemsEditor.Target.cs",
+			"Type": "Editor"
+		}
+	]
+}

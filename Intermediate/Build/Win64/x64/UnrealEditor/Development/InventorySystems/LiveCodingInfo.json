@@ -1,0 +1,11 @@
+{
+	"RemapUnityFiles": 
+	{
+		"Module.InventorySystems.gen.cpp.obj": [
+			"InventorySystems.init.gen.cpp.obj",
+			"InventorySystemsCharacter.gen.cpp.obj",
+			"InventorySystemsGameMode.gen.cpp.obj",
+			"InventorySystemsPlayerController.gen.cpp.obj"
+		]
+	}
+}

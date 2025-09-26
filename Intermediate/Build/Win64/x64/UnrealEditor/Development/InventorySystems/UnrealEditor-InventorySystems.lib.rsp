@@ -1,0 +1,17 @@
+/NOLOGO
+/errorReport:prompt
+/MACHINE:x64
+/SUBSYSTEM:WINDOWS
+/DEF
+/NAME:"UnrealEditor-InventorySystems.dll"
+/IGNORE:4221
+/NODEFAULTLIB
+"../Intermediate/Build/Win64/x64/UnrealEditor/Development/UnrealEd/SharedPCH.UnrealEd.Project.ValApi.ValExpApi.Cpp20.h.obj"
+"E:/UnrealLearningProject/InventorySystems/Intermediate/Build/Win64/x64/UnrealEditor/Development/InventorySystems/Module.InventorySystems.gen.cpp.obj"
+"E:/UnrealLearningProject/InventorySystems/Intermediate/Build/Win64/x64/UnrealEditor/Development/InventorySystems/InventorySystems.cpp.obj"
+"E:/UnrealLearningProject/InventorySystems/Intermediate/Build/Win64/x64/UnrealEditor/Development/InventorySystems/InventorySystemsCharacter.cpp.obj"
+"E:/UnrealLearningProject/InventorySystems/Intermediate/Build/Win64/x64/UnrealEditor/Development/InventorySystems/InventorySystemsGameMode.cpp.obj"
+"E:/UnrealLearningProject/InventorySystems/Intermediate/Build/Win64/x64/UnrealEditor/Development/InventorySystems/InventorySystemsPlayerController.cpp.obj"
+"E:/UnrealLearningProject/InventorySystems/Intermediate/Build/Win64/x64/UnrealEditor/Development/InventorySystems/PerModuleInline.gen.cpp.obj"
+"../Intermediate/Build/Win64/x64/UnrealEditor/Development/Default.rc2.res"
+/OUT:"E:/UnrealLearningProject/InventorySystems/Intermediate/Build/Win64/x64/UnrealEditor/Development/InventorySystems/UnrealEditor-InventorySystems.lib"

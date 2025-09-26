@@ -1,0 +1,36 @@
+{
+    "Version": "1.2",
+    "Data": {
+        "Source": "e:\\unreallearningproject\\inventorysystems\\intermediate\\build\\win64\\x64\\unrealeditor\\development\\inventorysystems\\module.inventorysystems.gen.cpp",
+        "ProvidedModule": "",
+        "PCH": "e:\\unrealsource\\ue56\\engine\\intermediate\\build\\win64\\x64\\unrealeditor\\development\\unrealed\\sharedpch.unrealed.project.valapi.valexpapi.cpp20.h.pch",
+        "Includes": [
+            "e:\\unreallearningproject\\inventorysystems\\intermediate\\build\\win64\\x64\\unrealeditor\\development\\inventorysystems\\definitions.inventorysystems.h",
+            "e:\\unreallearningproject\\inventorysystems\\intermediate\\build\\win64\\unrealeditor\\inc\\inventorysystems\\uht\\inventorysystems.init.gen.cpp",
+            "e:\\unreallearningproject\\inventorysystems\\intermediate\\build\\win64\\unrealeditor\\inc\\inventorysystems\\uht\\inventorysystemscharacter.gen.cpp",
+            "e:\\unreallearningproject\\inventorysystems\\source\\inventorysystems\\inventorysystemscharacter.h",
+            "e:\\unrealsource\\ue56\\engine\\source\\runtime\\engine\\classes\\gameframework\\character.h",
+            "e:\\unrealsource\\ue56\\engine\\source\\runtime\\engine\\classes\\gameframework\\charactermovementreplication.h",
+            "e:\\unrealsource\\ue56\\engine\\source\\runtime\\net\\core\\public\\net\\core\\nettoken\\nettokenexportcontext.h",
+            "e:\\unrealsource\\ue56\\engine\\source\\runtime\\experimental\\iris\\core\\public\\iris\\serialization\\irisobjectreferencepackagemap.h",
+            "e:\\unrealsource\\ue56\\engine\\intermediate\\build\\win64\\unrealeditor\\inc\\iriscore\\uht\\irisobjectreferencepackagemap.generated.h",
+            "e:\\unrealsource\\ue56\\engine\\intermediate\\build\\win64\\unrealeditor\\inc\\engine\\uht\\charactermovementreplication.generated.h",
+            "e:\\unrealsource\\ue56\\engine\\source\\runtime\\engine\\classes\\gameframework\\rootmotionsource.h",
+            "e:\\unrealsource\\ue56\\engine\\intermediate\\build\\win64\\unrealeditor\\inc\\engine\\uht\\rootmotionsource.generated.h",
+            "e:\\unrealsource\\ue56\\engine\\intermediate\\build\\win64\\unrealeditor\\inc\\engine\\uht\\character.generated.h",
+            "e:\\unreallearningproject\\inventorysystems\\intermediate\\build\\win64\\unrealeditor\\inc\\inventorysystems\\uht\\inventorysystemscharacter.generated.h",
+            "e:\\unreallearningproject\\inventorysystems\\intermediate\\build\\win64\\unrealeditor\\inc\\inventorysystems\\uht\\inventorysystemsgamemode.gen.cpp",
+            "e:\\unreallearningproject\\inventorysystems\\source\\inventorysystems\\inventorysystemsgamemode.h",
+            "e:\\unrealsource\\ue56\\engine\\source\\runtime\\engine\\classes\\gameframework\\gamemodebase.h",
+            "e:\\unrealsource\\ue56\\engine\\source\\runtime\\engine\\classes\\engine\\serverstatreplicator.h",
+            "e:\\unrealsource\\ue56\\engine\\intermediate\\build\\win64\\unrealeditor\\inc\\engine\\uht\\serverstatreplicator.generated.h",
+            "e:\\unrealsource\\ue56\\engine\\intermediate\\build\\win64\\unrealeditor\\inc\\engine\\uht\\gamemodebase.generated.h",
+            "e:\\unreallearningproject\\inventorysystems\\intermediate\\build\\win64\\unrealeditor\\inc\\inventorysystems\\uht\\inventorysystemsgamemode.generated.h",
+            "e:\\unreallearningproject\\inventorysystems\\intermediate\\build\\win64\\unrealeditor\\inc\\inventorysystems\\uht\\inventorysystemsplayercontroller.gen.cpp",
+            "e:\\unreallearningproject\\inventorysystems\\source\\inventorysystems\\inventorysystemsplayercontroller.h",
+            "e:\\unreallearningproject\\inventorysystems\\intermediate\\build\\win64\\unrealeditor\\inc\\inventorysystems\\uht\\inventorysystemsplayercontroller.generated.h"
+        ],
+        "ImportedModules": [],
+        "ImportedHeaderUnits": []
+    }
+}

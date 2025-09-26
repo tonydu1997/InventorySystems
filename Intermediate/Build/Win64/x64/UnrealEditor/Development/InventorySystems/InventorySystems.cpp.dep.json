@@ -1,0 +1,14 @@
+{
+    "Version": "1.2",
+    "Data": {
+        "Source": "e:\\unreallearningproject\\inventorysystems\\source\\inventorysystems\\inventorysystems.cpp",
+        "ProvidedModule": "",
+        "PCH": "e:\\unrealsource\\ue56\\engine\\intermediate\\build\\win64\\x64\\unrealeditor\\development\\unrealed\\sharedpch.unrealed.project.valapi.valexpapi.cpp20.h.pch",
+        "Includes": [
+            "e:\\unreallearningproject\\inventorysystems\\intermediate\\build\\win64\\x64\\unrealeditor\\development\\inventorysystems\\definitions.inventorysystems.h",
+            "e:\\unreallearningproject\\inventorysystems\\source\\inventorysystems\\inventorysystems.h"
+        ],
+        "ImportedModules": [],
+        "ImportedHeaderUnits": []
+    }
+}
