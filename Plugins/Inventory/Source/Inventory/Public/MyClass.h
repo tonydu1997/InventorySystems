@@ -17,6 +17,6 @@ class INVENTORY_API UMyClass : public UObject
 	UMyClass()
 	{
 		int32 MyValue = 42;
-		
+		int32 AnotherValue = MyValue * 2;
 	}
 };
