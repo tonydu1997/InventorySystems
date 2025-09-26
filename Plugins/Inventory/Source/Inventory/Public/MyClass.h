@@ -19,5 +19,6 @@ class INVENTORY_API UMyClass : public UObject
 		int32 MyValue = 42;
 		int32 AnotherValue = MyValue * 2;
 		UE_LOG(LogTemp, Warning, TEXT("MyValue: %d, AnotherValue: %d"), MyValue, AnotherValue);
+		int32 Sum = MyValue + AnotherValue;
 	}
 };
