@@ -1,9 +1,0 @@
-{
-	"SourceFiles": [
-		"E:\\UnrealLearningProject\\InventorySystems\\Source\\InventorySystems\\InventorySystems.Build.cs",
-		"E:\\UnrealLearningProject\\InventorySystems\\Plugins\\Inventory\\Source\\Inventory\\Inventory.Build.cs",
-		"E:\\UnrealLearningProject\\InventorySystems\\Source\\InventorySystems.Target.cs",
-		"E:\\UnrealLearningProject\\InventorySystems\\Source\\InventorySystemsEditor.Target.cs"
-	],
-	"EngineVersion": "5.6.1"
-}
